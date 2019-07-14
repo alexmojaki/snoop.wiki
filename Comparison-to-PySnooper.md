@@ -139,7 +139,7 @@ With snoop:
 20:40:56.24 <<< Return value from main: 0
 ```
 
-This is done using [executing](https://github.com/alexmojaki/executing). For now it can only locate call nodes but the aim is to expand this in the future.
+This is done using [executing](https://github.com/alexmojaki/executing).
 
 Also note how PySnooper repeats source lines whenever it encounters an exception or returns. It's redundant and even a bit confusing, since at a glance it's not obvious to the reader what the repetition means.
 
