@@ -203,8 +203,6 @@ snoop shows the file and line number of calls formatted like a traceback so that
 
 ![call line with clickable file link](https://i.imgur.com/HWy4yjx.png)
 
-PySnoop doesn't show filenames at all.
-
 ## Multiline statements
 
 PySnooper sometimes doesn't show the start of multiline statements. This lack of context can be confusing. For example:
